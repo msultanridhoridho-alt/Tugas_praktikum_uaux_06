@@ -1,0 +1,87 @@
+
+
+l margin dan padding default */
+body {
+    margin: 3;
+    padding: 2;
+    font-family: sans-serif;
+    color: #333;
+}
+
+.container {
+    display: grid;
+    grid-template-areas:
+        "nav header"
+        "nav content"
+        "nav footer";
+
+    grid-template-columns: 100px 1fr;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+    gap: 10px; 
+    padding: 10px; 
+}
+
+
+.header {
+    grid-area: header;
+}
+
+.nav {
+    grid-area: nav;
+}
+
+.main-content {
+    grid-area: content;
+    display: flex;
+}
+
+.footer {
+    grid-area: footer;
+}
+
+
+.article {
+    flex-grow: 1; 
+    padding-right: 10px; 
+}
+
+.aside {
+    flex-shrink: 0; 
+    width: 250px; 
+}
+
+
+.nav {
+    background-color: #f7baba; 
+}
+
+.header, .footer {
+    background-color: #f7f7b5; 
+}
+
+.article {
+    background-color: #ffffff; 
+}
+
+.aside {
+    background-color: #00ffff; 
+}
+
+.container {
+    padding: 15px;
+    border: 1px solid #ccc; 
+    text-align: center;
+}
+
+
+.main-content {
+    border: none; 
+    padding: 0;
+    gap: 5px; 
+}
+
+.article, .aside {
+    border: 1px solid #ccc;
+    padding: 15px;
+}
